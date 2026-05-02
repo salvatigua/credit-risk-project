@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+jupyter
+sqlalchemy
+psycopg2-binary # Driver para conectar Python con Postgres
+python-dotenv

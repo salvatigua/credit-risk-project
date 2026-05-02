@@ -1,0 +1,18 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Datos (NUNCA subir los CSVs)
+data/raw/
+data/processed/
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
